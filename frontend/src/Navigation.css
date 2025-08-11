@@ -1,0 +1,81 @@
+/* Navigation.css */
+.sidebar {
+    width: 60px; /* Collapsed width */
+    background-color: #1a1a1a;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1rem;
+    transition: width 0.3s ease; /* Smooth transition for width */
+  }
+  
+  .sidebar:hover {
+    width: 250px; /* Expanded width on hover */
+  }
+  
+  .nav-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+    white-space: nowrap; /* Prevent text from wrapping */
+  }
+  
+  .nav-item-name {
+    margin-left: 1rem;
+    opacity: 0; /* Start with text hidden */
+    transition: opacity 0.3s ease; /* Smooth transition for text */
+  }
+  
+  .sidebar:hover .nav-item-name {
+    opacity: 1; /* Show text on hover */
+  }
+  
+  .relative {
+    position: relative;
+  }
+  
+  .dropdown {
+    position: absolute;
+    right: 0;
+    top: 100%;
+    background-color: white;
+    color: black;
+    width: 150px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+  }
+  
+  .dropdown-item {
+    padding: 10px;
+    cursor: pointer;
+  }
+  .nav-item {
+    @apply flex items-center space-x-4 text-white transition-transform;
+  }
+  
+  .nav-item:hover {
+    @apply translate-x-1; /* Slight movement on hover */
+  }
+  
+  .nav-item-name {
+    @apply text-base whitespace-nowrap; /* Ensures no wrapping */
+  }
+  
+  .dropdown-item:hover {
+    background-color: #ddd;
+  }
+  
+  .footer-links {
+    margin-top: auto;
+  }
+  
+  .footer-item {
+    margin-bottom: 1rem;
+    padding: 0.5rem 0;
+  }
+  

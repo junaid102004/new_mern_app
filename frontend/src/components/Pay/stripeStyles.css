@@ -1,0 +1,22 @@
+.StripeElement {
+    background-color: white;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+    height: 40px;
+  }
+  
+  .StripeElement--focus {
+    border-color: #5a67d8;
+  }
+  
+  .StripeElement--invalid {
+    border-color: #e53e3e;
+  }
+  
+  .StripeElement--webkit-autofill {
+    background-color: #fefde5 !important;
+  }
+  
